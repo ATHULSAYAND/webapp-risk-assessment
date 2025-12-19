@@ -1,0 +1,2 @@
+# Core dependencies (Python 3.7+ standard library only)
+# No external packages required
